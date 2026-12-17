@@ -1,0 +1,28 @@
+# Magazine article page — design handoff
+
+Reference: editorial luxury-magazine article page (Tatler Asia style). Placeholder brand "Aurelia"; replace masthead, copy, images, author. `index.html` is a static, responsive implementation (inline styles, no build step). Port it to your framework/components as needed.
+
+## Fonts (Google Fonts)
+- Display/headlines: Bodoni Moda 400/500 (masthead 84px / -0.04em; H1 40/54px, -0.01em; H2 32/42px; newsletter title 34px)
+- Nav, buttons, tags, labels: Oswald 400/500, uppercase, 15-17px
+- Body: Hanken Grotesk 300, 18/34px; bold standfirst 700; drop cap 800, 136px
+
+## Colors
+- Ink #000, body text #484848, meta/captions #6b6b6b (4.5:1 on white)
+- Borders #d9d9d9 (rules), #cfcfcf (cards), #bdbdbd (inputs/tags)
+- Accent tan #D7A98B (card edge, button, standfirst bar, link underlines)
+- Footer bg #000, footer text #fff / #d6d6d6
+- Image placeholders #e8dfd3 / #eadfd0
+
+## Layout
+- Page fluid; hero/curated container max 1230px (24px side padding); article column max 826px (780 content)
+- Header: masthead row (22px top pad), nav row 76px high, 9% side padding, 1px bottom rule
+- Title block max 960px centered: breadcrumb → H1 (mt 22) → byline row (mt 30) → hero (mt 38), aspect 1182/700, caption 14/20
+- Article (mt 48): "In a rush?" card 430px wide (14px tan left edge, shadow 0 3px 8px rgba(0,0,0,.18)); newsletter card floats right 300px, 1px border, 40/24/28 padding, stacks under 820px
+- Standfirst bold 18/34, then 110x14 tan bar (mt 24, mb 30), drop-cap first paragraph, paragraphs 28px gap
+- Inline figures full column width, aspect 777/500, caption 14/20 with bold "Above"
+- Sections after body: H2 + numbered tips, "Now read" (top rule, 3 underlined links), tag outlines, author block (96px circle), "Curated for you" 5-col grid gap 14 (square tiles), black footer (links, socials, store buttons, copyright + back to top)
+
+## Notes
+- Sections below the first fold are inferred (source was behind a sign-up wall), so verify styling if you need an exact match.
+- Images are picsum.photos placeholders; all copy is lorem ipsum. See README.md for GitHub Pages deployment.
