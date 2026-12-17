@@ -1,4 +1,4 @@
-# Aurelia — magazine article template
+# brainwix-template
 
 Static, single-file magazine article page. No build step, no dependencies.
 All copy is lorem ipsum and all images are placeholders from picsum.photos.
