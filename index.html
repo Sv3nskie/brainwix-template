@@ -78,9 +78,19 @@ footer a:hover{text-decoration:underline}
 .article a:not(.ul):not(.tag):not(.btn):hover{text-decoration:none;border-color:var(--primary)}
 .quote{margin:36px 0;padding:6px 0 6px 28px;border-left:4px solid var(--primary);font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:27px;line-height:40px;color:var(--primary);clear:both}
 .quote p{margin:0}
-.book .btn{border-bottom:0;display:flex;align-items:center;justify-content:center;text-decoration:none}
-.book .btn:hover{text-decoration:none;background:var(--secondary);color:#fff}
-.book .btn-outline:hover{border-color:var(--secondary)}
+.book{background:var(--primary);color:#fff;border:0;padding:12px;text-align:left}
+.book-inner{border:1px solid rgba(182,162,93,.55);padding:34px 26px 28px}
+.eyebrow{display:flex;align-items:center;gap:12px;font-family:Jost,sans-serif;font-size:11px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--secondary)}
+.eyebrow::before{content:"";width:28px;height:1px;background:var(--secondary)}
+.book-title{margin-top:18px;font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:31px;line-height:1.12;letter-spacing:-0.01em;color:#fff}
+.book p{margin:16px 0 26px;font-size:15px;line-height:25px;color:rgba(255,255,255,.72)}
+.book-cta{display:flex;align-items:center;justify-content:space-between;gap:12px;height:52px;padding:0 20px;background:var(--secondary);color:var(--primary);font-family:Jost,sans-serif;font-weight:500;font-size:13px;letter-spacing:.14em;text-transform:uppercase;transition:background .25s,color .25s}
+.book-cta:hover{background:#fff;text-decoration:none}
+.book-contact{margin-top:26px;padding-top:22px;border-top:1px solid rgba(255,255,255,.14)}
+.book-contact a{display:flex;justify-content:space-between;align-items:baseline;padding:7px 0;font-size:15px;font-weight:400;color:#fff;letter-spacing:.02em}
+.book-contact a span{font-family:Jost,sans-serif;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.55)}
+.book-contact a:hover{text-decoration:none;color:var(--secondary)}
+.book-hours{margin-top:16px;font-size:13px;line-height:21px;color:rgba(255,255,255,.5)}
 .cards{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
 .card{position:relative;display:flex;align-items:flex-end;aspect-ratio:1/1;padding:22px;overflow:hidden;background:#111;text-align:left;font-family:'Cormorant Garamond',Georgia,serif;font-size:24px;line-height:1.15;color:#fff}
 .card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s}
@@ -132,12 +142,17 @@ footer a:hover{text-decoration:underline}
 <!-- ARTICLE BODY -->
 <article class="article">
 <aside class="nl book">
-<div style="font-family:'Cormorant Garamond',Georgia,serif;font-size:32px;line-height:1.15;color:var(--primary);font-weight:500">Begin Your Journey Towards Clearer Vision</div>
-<p style="margin:14px 0 22px;font-size:16px;line-height:26px">Schedule a comprehensive eye assessment to discover how modern cataract surgery may open the way to clearer vision, renewed confidence and greater visual freedom.</p>
-<a href="https://ascendeyeclinic.com.sg/contact-us/" class="btn btn-dark">Book an appointment</a>
-<div style="display:flex;align-items:center;gap:12px;margin:20px 0;font-size:14px;color:#6b6b6b"><span style="flex:1;height:1px;background:#d0d0d0"></span>or<span style="flex:1;height:1px;background:#d0d0d0"></span></div>
-<a href="https://wa.me/6588183788" class="btn btn-outline">WhatsApp +65 8818 3788</a>
-<p style="margin:20px 0 0;font-size:14px;line-height:22px;color:#6b6b6b">Call <a href="tel:+6563203788" style="border-bottom:1px solid #6b6b6b">+65 6320 3788</a><br>Mon–Fri 8.30am–5.30pm · Sat 8.30am–1pm</p>
+<div class="book-inner">
+<div class="eyebrow">Private consultation</div>
+<div class="book-title">Begin Your Journey Towards Clearer Vision</div>
+<p>Schedule a comprehensive eye assessment to discover how modern cataract surgery may open the way to clearer vision, renewed confidence and greater visual freedom.</p>
+<a href="https://ascendeyeclinic.com.sg/contact-us/" class="book-cta">Book an appointment<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+<div class="book-contact">
+<a href="tel:+6563203788"><span>Call</span>+65 6320 3788</a>
+<a href="https://wa.me/6588183788"><span>WhatsApp</span>+65 8818 3788</a>
+</div>
+<div class="book-hours">Mon–Fri 8.30am–5.30pm<br>Sat 8.30am–1.00pm</div>
+</div>
 </aside>
 
 <p style="margin:0;font-weight:700">A cataract is a common age-related eye condition that makes daily activities such as reading, driving and recognising faces challenging. If you have cataracts, you may wonder whether you are suitable for surgery. Suitability for surgery is not determined by one test result or age alone. It depends on how cataracts affect your lifestyle, eye health and whether surgery is likely to provide meaningful benefit.</p>
