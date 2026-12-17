@@ -8,9 +8,9 @@ Reference: editorial luxury-magazine article page (Tatler Asia style). Placehold
 - Body: Jost 300, 18/34px; bold standfirst 700; drop cap 700, 136px
 
 ## Colors
-- Navy #0A2E4E (masthead, headings, nav, drop cap, pull quotes, primary button, footer bg); body text #484848, meta/captions #6b6b6b (4.5:1 on white)
+- Primary navy #0A2E4E (masthead, headings, nav, drop cap, standfirst bar, pull-quote rule, link text, primary/outline buttons, footer bg); body text #484848, meta/captions #6b6b6b (4.5:1 on white)
 - Borders #d9d9d9 (rules), #cfcfcf (cards), #bdbdbd (inputs/tags)
-- Accent gold #B6A25D (card edge, button, standfirst bar, link underlines)
+- Secondary gold #B6A25D (link underlines, list markers, card labels, button hover)
 - Footer bg #0A2E4E, footer text #fff / #d6d6d6
 - Image placeholders #e8dfd3 / #eadfd0
 
