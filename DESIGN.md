@@ -2,15 +2,15 @@
 
 Reference: editorial luxury-magazine article page (Tatler Asia style). Placeholder brand "Aurelia"; replace masthead, copy, images, author. `index.html` is a static, responsive implementation (inline styles, no build step). Port it to your framework/components as needed.
 
-## Fonts (Google Fonts)
-- Display/headlines: Bodoni Moda 400/500 (masthead 84px / -0.04em; H1 40/54px, -0.01em; H2 32/42px; newsletter title 34px)
-- Nav, buttons, tags, labels: Oswald 400/500, uppercase, 15-17px
-- Body: Hanken Grotesk 300, 18/34px; bold standfirst 700; drop cap 800, 136px
+## Fonts (self-hosted, `fonts/`, from the Ascend approved set)
+- Display/headlines: Cormorant Garamond 400/500 variable (masthead 84px / -0.04em; H1 40/54px, -0.01em; H2 32/42px; newsletter title 34px)
+- Nav, buttons, tags, labels: Jost 400/500, uppercase, 15-17px
+- Body: Jost 300, 18/34px; bold standfirst 700; drop cap 700, 136px
 
 ## Colors
 - Ink #000, body text #484848, meta/captions #6b6b6b (4.5:1 on white)
 - Borders #d9d9d9 (rules), #cfcfcf (cards), #bdbdbd (inputs/tags)
-- Accent tan #D7A98B (card edge, button, standfirst bar, link underlines)
+- Accent gold #B6A25D (card edge, button, standfirst bar, link underlines)
 - Footer bg #000, footer text #fff / #d6d6d6
 - Image placeholders #e8dfd3 / #eadfd0
 
