@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Aurelia — Magazine article template</title>
-<meta name="description" content="Static magazine article page template. Placeholder text and images.">
+<title>Am I Eligible For Cataract Surgery? — Ascend Eye Clinic</title>
+<meta name="description" content="Who is suitable for cataract surgery, what factors matter and how an eye specialist assesses whether it is the right step for you.">
 
 <style>
 @font-face{font-family:'Cormorant Garamond';src:url('fonts/CormorantGaramond.ttf') format('truetype');font-weight:300 700;font-display:swap}
@@ -67,18 +67,41 @@ footer a:hover{text-decoration:underline}
   footer{padding:44px 24px 32px}
   .foot-mast{font-size:44px!important}
 }
+
+.masthead{font-size:56px;letter-spacing:-0.02em}
+.article ul{margin:0 0 28px;padding-left:24px}
+.article ul li{margin-bottom:10px;padding-left:6px}
+.article ul li::marker{color:#B6A25D}
+.article strong{font-weight:600;color:#000}
+.article a:not(.ul):not(.tag){color:#000;border-bottom:1px solid #B6A25D}
+.article a:not(.ul):not(.tag):hover{text-decoration:none;border-color:#000}
+.quote{margin:36px 0;padding:6px 0 6px 28px;border-left:4px solid #B6A25D;font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:27px;line-height:40px;color:#000;clear:both}
+.quote p{margin:0}
+.book .btn{display:flex;align-items:center;justify-content:center;text-decoration:none}
+.book .btn:hover{text-decoration:none;background:#B6A25D;color:#000}
+.book .btn-outline:hover{border-color:#B6A25D}
+.cards{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.card{display:flex;align-items:flex-end;aspect-ratio:1/1;padding:22px;background:#f3efe4;border:1px solid #e6dfcc;text-align:left;font-family:'Cormorant Garamond',Georgia,serif;font-size:24px;line-height:1.15;color:#000;transition:background .3s}
+.card span{font-family:Jost,sans-serif;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#6b6b6b;display:block;margin-bottom:8px}
+.card:hover{background:#B6A25D;text-decoration:none;border-color:#B6A25D}
+.card:hover span{color:#000}
+.foot-cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px;margin-top:44px;font-size:15px;line-height:26px;color:#d6d6d6;font-weight:400}
+.foot-cols h3{margin:0 0 10px;font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:24px;color:#fff}
+.foot-cols a{display:block}
+@media (max-width:820px){.cards{grid-template-columns:repeat(3,minmax(0,1fr))}.foot-cols{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.masthead{font-size:38px}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.foot-cols{grid-template-columns:1fr}.quote{font-size:23px;line-height:34px}.card{font-size:20px}}
 </style>
 </head>
-<body>
+<body id="top">
 
 <!-- HEADER -->
 <header style="border-bottom:1px solid #d9d9d9">
-<div style="text-align:center;padding:22px 24px 0">
-<a href="#" class="masthead">Aurelia</a>
+<div style="text-align:center;padding:26px 24px 4px">
+<a href="https://ascendeyeclinic.com.sg/" class="masthead">Ascend Eye Clinic</a>
 </div>
 <div class="navrow">
 <nav aria-label="Sections" class="nav">
-<a href="#">Section one</a><a href="#">Section two</a><a href="#">Section three</a><a href="#">Section four</a><a href="#">Section five</a><a href="#">Section six</a><a href="#">More</a>
+<a href="https://ascendeyeclinic.com.sg/dr-errol-chan/">About</a><a href="#">Eye Conditions</a><a href="#">Treatments &amp; Services</a><a href="#">Vision Correction</a><a href="#">Eye Screening</a><a href="https://ascendeyeclinic.com.sg/resources/">Resources</a><a href="https://ascendeyeclinic.com.sg/contact-us/">Contact</a>
 </nav>
 </div>
 </header>
@@ -86,124 +109,146 @@ footer a:hover{text-decoration:underline}
 <main>
 <!-- TITLE BLOCK -->
 <section style="max-width:960px;margin:0 auto;padding:56px 24px 0;text-align:center">
-<div class="kicker"><a href="#">Category</a> <span style="margin:0 6px">|</span> <a href="#">Subcategory</a></div>
-<h1 class="h1">Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod tempor</h1>
+<div class="kicker"><a href="https://ascendeyeclinic.com.sg/resources/">Resources</a> <span style="margin:0 6px">|</span> <a href="https://ascendeyeclinic.com.sg/category/articles/">Articles</a></div>
+<h1 class="h1">Am I Eligible For Cataract Surgery?</h1>
 <div style="display:flex;align-items:center;justify-content:center;gap:22px;margin-top:30px;text-align:left">
-<div style="font-size:15px;line-height:22px;font-weight:400">
-<div style="color:#6b6b6b"><a href="#">By Author Name</a></div>
-<div style="color:#000">January 1, 2026</div>
+<div style="font-size:15px;line-height:22px;font-weight:400;text-align:center">
+<div style="color:#6b6b6b">By <a href="https://ascendeyeclinic.com.sg/dr-errol-chan/">Dr Errol Chan</a>, Medical Director and Senior Consultant Ophthalmologist</div>
+<div style="color:#000">September 8, 2026</div>
 </div>
 </div>
 </section>
 
 <!-- HERO -->
 <section class="wrap" style="margin-top:38px">
-<img class="img" src="https://picsum.photos/seed/aurelia-hero/1182/700" width="1182" height="700" alt="Placeholder cover image" style="aspect-ratio:1182/700">
-<p class="cap" style="margin-top:14px"><strong style="text-transform:uppercase">Cover</strong> Lorem ipsum dolor sit amet, consectetur adipiscing elit (Photo: Placeholder)</p>
+<img class="img" src="https://ascendeyeclinic.com.sg/wp-content/uploads/2026/12/Ascendeye_16.webp" alt="Cataract surgery at Ascend Eye Clinic" style="aspect-ratio:1182/700">
+<p class="cap" style="margin-top:14px"><strong style="text-transform:uppercase">Cover</strong> Suitability for cataract surgery depends on your lifestyle, eye health and the benefit surgery is likely to bring (Photo: Ascend Eye Clinic)</p>
 </section>
 
 <!-- ARTICLE BODY -->
 <article class="article">
-<aside class="nl">
-<div style="font-family:'Cormorant Garamond',Georgia,serif;font-size:34px;line-height:1.2;color:#000;font-weight:500">Our Newsletter</div>
-<p style="margin:14px 0 22px">Lorem ipsum dolor sit amet, consectetur adipiscing elit</p>
-<form onsubmit="return false">
-<label for="em" style="position:absolute;left:-9999px">Email</label>
-<input id="em" type="email" placeholder="Email" autocomplete="email" style="width:100%;height:48px;padding:0 14px;border:1px solid #bdbdbd;font:300 18px Jost,sans-serif;color:#484848;background:#fff">
-<button type="submit" class="btn btn-dark" style="margin-top:22px">Sign up now</button>
+<aside class="nl book">
+<div style="font-family:'Cormorant Garamond',Georgia,serif;font-size:32px;line-height:1.15;color:#000;font-weight:500">Begin Your Journey Towards Clearer Vision</div>
+<p style="margin:14px 0 22px;font-size:16px;line-height:26px">Schedule a comprehensive eye assessment to discover how modern cataract surgery may open the way to clearer vision, renewed confidence and greater visual freedom.</p>
+<a href="https://ascendeyeclinic.com.sg/contact-us/" class="btn btn-dark">Book an appointment</a>
 <div style="display:flex;align-items:center;gap:12px;margin:20px 0;font-size:14px;color:#6b6b6b"><span style="flex:1;height:1px;background:#d0d0d0"></span>or<span style="flex:1;height:1px;background:#d0d0d0"></span></div>
-<button type="button" class="btn btn-outline">Continue with email link</button>
-</form>
-<p style="margin:20px 0 0;font-size:14px;line-height:22px;color:#6b6b6b">By signing up, you agree to our <a href="#" style="border-bottom:1px solid #6b6b6b">terms</a> and <a href="#" style="border-bottom:1px solid #6b6b6b">privacy policy</a></p>
+<a href="https://wa.me/6588183788" class="btn btn-outline">WhatsApp +65 8818 3788</a>
+<p style="margin:20px 0 0;font-size:14px;line-height:22px;color:#6b6b6b">Call <a href="tel:+6563203788" style="border-bottom:1px solid #6b6b6b">+65 6320 3788</a><br>Mon–Fri 8.30am–5.30pm · Sat 8.30am–1pm</p>
 </aside>
 
-<p style="margin:0;font-weight:700">Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat</p>
+<p style="margin:0;font-weight:700">A cataract is a common age-related eye condition that makes daily activities such as reading, driving and recognising faces challenging. If you have cataracts, you may wonder whether you are suitable for surgery. Suitability for surgery is not determined by one test result or age alone. It depends on how cataracts affect your lifestyle, eye health and whether surgery is likely to provide meaningful benefit.</p>
 <div style="overflow:hidden;height:14px;background:#B6A25D;margin:24px 0 30px"></div>
 
-<p><span class="dropcap">L</span>orem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
-<p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</p>
-<p style="font-weight:700;font-style:italic">See also: <a href="#" class="ul">Nemo enim ipsam voluptatem quia voluptas sit aspernatur</a></p>
+<p><span class="dropcap">I</span>n this article, we explain who may be suitable for cataract surgery, what factors to consider and how an eye specialist assesses whether it is the right step for you.</p>
+
+<h2 class="h2">When Is Cataract Surgery Usually Considered?</h2>
+<p>Cataract surgery is considered when cataracts begin to interfere with daily activities. This includes:</p>
+<ul>
+<li>Finding it difficult to read, work or recognise faces clearly</li>
+<li>Experiencing glare or halos around lights</li>
+<li>Struggling to drive safely, particularly at night</li>
+<li>Difficulty driving at night</li>
+<li>Colours appearing dim or faded</li>
+<li>Blurry vision even with visual aids like glasses</li>
+</ul>
 
 <figure style="margin:0 0 28px;clear:both">
-<img class="img" src="https://picsum.photos/seed/aurelia-one/777/500" width="777" height="500" alt="Placeholder image" style="aspect-ratio:777/500">
-<figcaption class="cap"><strong>Above</strong> Neque porro quisquam est qui dolorem ipsum quia dolor sit amet (Photo: Placeholder)</figcaption>
+<img class="img" src="https://ascendeyeclinic.com.sg/wp-content/uploads/2026/12/Visual-Symptoms-Comparison-Chart-centred.webp" alt="Visual symptoms comparison chart">
+<figcaption class="cap"><strong>Above</strong> How common cataract symptoms compare with normal vision (Image: Ascend Eye Clinic)</figcaption>
 </figure>
 
-<p>Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur.</p>
-<p>Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla pariatur. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupti.</p>
+<blockquote class="quote"><p>“Cataract surgery should be seriously considered once blurry vision begins to interfere with daily life. Ultimately, the right time for cataract surgery depends on how the cataract affects your daily life, your eye health and your specific visual needs.”</p></blockquote>
 
-<figure style="margin:0 0 28px">
-<img class="img" src="https://picsum.photos/seed/aurelia-two/777/500" width="777" height="500" alt="Placeholder image" style="aspect-ratio:777/500">
-<figcaption class="cap"><strong>Above</strong> Quos dolores et quas molestias excepturi sint occaecati (Photo: Placeholder)</figcaption>
-</figure>
+<h2 class="h2">Does A Cataract Need To Be “Ripe” Before Cataract Surgery?</h2>
+<p>Cataracts do not need to be “ripe” before they can be removed. In fact, waiting for a cataract to become advanced could make surgery more complex. Furthermore, advanced cataracts increase the risk of angle closure glaucoma by causing the lens to swell, narrowing the eye’s drainage angle and raising eye pressure.</p>
 
-<p>Temporibus autem quibusdam et aut officiis debitis aut rerum necessitatibus saepe eveniet ut et voluptates repudiandae sint et molestiae non recusandae. Itaque earum rerum hic tenetur a sapiente delectus, ut aut reiciendis voluptatibus maiores alias consequatur aut perferendis doloribus asperiores repellat.</p>
+<h2 class="h2">Does Another Health Condition Make Me Unsuitable For Cataract Surgery?</h2>
+<p>Generally, no. In fact, having cataracts with another eye condition offers an opportunity to treat both eye conditions at the same time.</p>
+<ul>
+<li><strong>Retinal conditions</strong>: In general, eye conditions such as <a href="#">age-related macular degeneration</a>, <a href="#">diabetic retinopathy</a> or <a href="#">epiretinal membrane</a> need to be stabilised before cataract surgery, though they can be treated at the same time that cataract surgery is performed. This ensures that patients achieve good control of their condition and attain optimal improvement in their vision.</li>
+<li><strong><a href="#">Glaucoma</a></strong>: Cataract surgery can treat angle closure glaucoma, a specific form of glaucoma. By removing the cataractous lens, this increases the drainage space within the eye, slowing down the progression of angle closure. In other cases of glaucoma, cataract surgery can be performed in conjunction with glaucoma surgery to optimise the control of both conditions. Such glaucoma surgeries include <a href="#">minimally-invasive glaucoma surgery (MIGS)</a>, <a href="#">trabeculectomy</a> or <a href="#">glaucoma drainage implant</a>.</li>
+<li><strong>Corneal scarring</strong>: In patients with corneal scarring, cataract surgery can be safely performed to reduce scarring.</li>
+<li><strong>Previous eye surgery</strong>: If you have undergone refractive surgeries such as LASIK, transPRK or SMILE Pro 2.0 before, cataract surgery can be safely performed. It is important that the eye surgeon adopts a rigorous approach in determining the specific power of your lens implant so that you achieve your target correction and optimal vision after surgery without needing glasses.</li>
+</ul>
 
-<h2 class="h2">Lorem ipsum dolor sit amet</h2>
-<ol style="margin:0 0 28px;padding-left:28px">
-<li style="margin-bottom:18px;padding-left:6px"><strong style="font-weight:700;color:#000">Lorem ipsum.</strong> Dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt.</li>
-<li style="margin-bottom:18px;padding-left:6px"><strong style="font-weight:700;color:#000">Ut enim ad minim.</strong> Veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip.</li>
-<li style="margin-bottom:18px;padding-left:6px"><strong style="font-weight:700;color:#000">Duis aute irure.</strong> Dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat.</li>
-<li style="margin-bottom:18px;padding-left:6px"><strong style="font-weight:700;color:#000">Excepteur sint.</strong> Occaecat cupidatat non proident, sunt in culpa qui officia deserunt.</li>
-<li style="margin-bottom:18px;padding-left:6px"><strong style="font-weight:700;color:#000">Sed ut perspiciatis.</strong> Unde omnis iste natus error sit voluptatem accusantium doloremque.</li>
-<li style="margin-bottom:18px;padding-left:6px"><strong style="font-weight:700;color:#000">Nemo enim ipsam.</strong> Voluptatem quia voluptas sit aspernatur aut odit aut fugit.</li>
-<li style="margin-bottom:18px;padding-left:6px"><strong style="font-weight:700;color:#000">Neque porro.</strong> Quisquam est qui dolorem ipsum quia dolor sit amet consectetur.</li>
-</ol>
+<h2 class="h2">How Do I Tell If I Need Cataract Surgery?</h2>
+<p>You will need to undergo a specialised cataract assessment to determine the extent to which cataracts are affecting your vision, your eligibility for cataract surgery and the improvements to your vision after customised cataract surgery. The assessment includes:</p>
+<ul>
+<li>Checking your vision and spectacle prescription</li>
+<li>Examining the cataract and overall health of your eye</li>
+<li>Assessing your retina, optic nerve and eye pressure</li>
+<li>Measuring the shape and length of your eye to calculate the power of the artificial lens implant</li>
+<li>Discussing your medical history, medication and previous eye procedures</li>
+<li>Understanding your work, hobbies and driving needs</li>
+</ul>
+
+<blockquote class="quote"><p>“Modern cataract surgery is not simply about removing a cloudy lens. It offers an opportunity to regain clearer vision in a way that is tailored to each patient’s eye health, lifestyle and visual needs. For most patients, this means greater freedom from spectacles and a renewed sense of ease, confidence and independence.”</p></blockquote>
+
+<p>If cataracts are beginning to affect your daily routine or make the activities you enjoy a bit more challenging, consulting an eye specialist could help you comfortably decide on the next steps to take for your vision.</p>
+<p style="font-weight:700;font-style:italic">Next: <a href="https://ascendeyeclinic.com.sg/choosing-the-right-cataract-lens-implant-for-your-lifestyle/" class="ul">Choosing The Right Cataract Lens Implant To Suit Your Lifestyle</a></p>
 
 <!-- NOW READ -->
 <section style="margin-top:48px;padding-top:28px;border-top:1px solid #d9d9d9">
 <div style="font-family:Jost,sans-serif;font-weight:500;font-size:20px;letter-spacing:0.02em;text-transform:uppercase;color:#000">Now read</div>
 <ul style="list-style:none;margin:16px 0 0;padding:0">
-<li style="padding:14px 0;border-bottom:1px solid #e4e4e4"><a href="#" class="ul" style="font-weight:400">Lorem ipsum dolor sit amet consectetur</a></li>
-<li style="padding:14px 0;border-bottom:1px solid #e4e4e4"><a href="#" class="ul" style="font-weight:400">Sed do eiusmod tempor incididunt ut labore</a></li>
-<li style="padding:14px 0"><a href="#" class="ul" style="font-weight:400">Ut enim ad minim veniam quis nostrud</a></li>
+<li style="padding:14px 0;border-bottom:1px solid #e4e4e4"><a href="https://ascendeyeclinic.com.sg/choosing-the-right-cataract-lens-implant-for-your-lifestyle/" class="ul" style="font-weight:400">Choosing The Right Cataract Lens Implant To Suit Your Lifestyle</a></li>
+<li style="padding:14px 0;border-bottom:1px solid #e4e4e4"><a href="#" class="ul" style="font-weight:400">Cataracts: causes, symptoms and treatment</a></li>
+<li style="padding:14px 0"><a href="#" class="ul" style="font-weight:400">Intraocular lens implants explained</a></li>
 </ul>
 </section>
 
 <!-- TAGS -->
 <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:36px">
-<a href="#" class="tag">Tag one</a>
-<a href="#" class="tag">Tag two</a>
-<a href="#" class="tag">Tag three</a>
-<a href="#" class="tag">Tag four</a>
-<a href="#" class="tag">Tag five</a>
+<a href="#" class="tag">Cataract</a>
+<a href="#" class="tag">Cataract surgery</a>
+<a href="#" class="tag">Glaucoma</a>
+<a href="#" class="tag">Lens implants</a>
+<a href="#" class="tag">Eye health</a>
 </div>
 
 <!-- AUTHOR -->
-<section style="display:flex;align-items:center;gap:24px;margin-top:44px;padding:28px 0;border-top:1px solid #d9d9d9;border-bottom:1px solid #d9d9d9">
-<img src="https://picsum.photos/seed/aurelia-author/192/192" width="96" height="96" alt="Author placeholder photo" style="flex:none;width:96px;height:96px;border-radius:50%;object-fit:cover;background:#e8dfd3">
-<div style="font-size:16px;line-height:26px"><div style="font-family:'Cormorant Garamond',Georgia,serif;font-size:26px;line-height:34px;color:#000">Author Name</div><div class="kicker" style="font-size:14px">Job Title</div><div style="margin-top:6px">Lorem ipsum dolor sit amet, consectetur adipiscing elit. <a href="#" class="ul">More stories</a></div></div>
+<section style="margin-top:44px;padding:36px 0;border-top:1px solid #d9d9d9;border-bottom:1px solid #d9d9d9">
+<h2 class="h2" style="margin:0 0 24px">Meet Our Eye Specialist</h2>
+<div style="display:flex;align-items:flex-start;gap:28px;flex-wrap:wrap">
+<img src="https://ascendeyeclinic.com.sg/wp-content/uploads/2026/12/dr-errol-chan-1024x1024.webp" width="140" height="140" alt="Dr Errol Chan" style="flex:none;width:140px;height:140px;border-radius:50%;object-fit:cover;background:#e8dfd3">
+<div style="flex:1;min-width:240px;font-size:16px;line-height:26px">
+<div style="font-family:'Cormorant Garamond',Georgia,serif;font-size:30px;line-height:36px;color:#000">Dr Errol Chan</div>
+<div class="kicker" style="font-size:14px;margin-top:4px">Medical Director and Senior Consultant Ophthalmologist</div>
+<div style="margin-top:6px;font-size:14px;line-height:22px;color:#6b6b6b">MBBS(S’pore), MMed(Ophth), MRCS(Edin), FRCS(Edin), FRCOphth(Lond), FRCS(Glasg), FRCS(Canada), FAMS(S’pore)</div>
+</div>
+</div>
+<div style="font-size:17px;line-height:30px;margin-top:24px">
+<p>Dr Errol Chan, Medical Director and Senior Consultant Ophthalmologist at Ascend Eye Clinic in Singapore, has more than 18 years of clinical experience and has performed over 10,000 eye procedures. He is a triple-Fellowship trained and internationally-recognised Ophthalmologist. He was awarded international fellowships at McGill University, Canada and Moorfields Eye Hospital London, UK, and holds Ophthalmology accreditation from the UK, Canada and Singapore.</p>
+<p>Dr Chan specialises in treating all cataract conditions, including high-risk and complex cases, including cataracts in patients who desire a high degree of spectacle-independence or a customised solution to improving their vision. He also consults with patients requiring concurrent management of cataract and their glaucoma or retinal condition, and for patients seeking a second opinion on their diagnosis or treatment options.</p>
+<p style="margin:0">Dr Chan’s approach is highly personalised to every patient he serves. He carefully considers each patient’s prescription, eye health, lifestyle and visual needs before recommending the most medically-appropriate treatment option that is most suited to them. Guided by compassion, he aims to ensure that his patients feel heard, reassured and supported throughout their treatment journey. By leveraging on diagnostic technology and providing personalised, attentive care, he helps patients to achieve their optimal visual potential. <a href="https://ascendeyeclinic.com.sg/dr-errol-chan/" class="ul">More about Dr Chan</a></p>
+</div>
 </section>
 </article>
 
 <!-- CURATED -->
 <section class="wrap" style="margin-top:72px;text-align:center">
-<h2 class="h2" style="margin:0 0 28px;font-size:36px;line-height:1.2">Curated for you</h2>
-<div class="grid">
-<a href="#" aria-label="Story 1"><img src="https://picsum.photos/seed/aurelia-c1/480/480" width="480" height="480" alt="" loading="lazy"></a>
-<a href="#" aria-label="Story 2"><img src="https://picsum.photos/seed/aurelia-c2/480/480" width="480" height="480" alt="" loading="lazy"></a>
-<a href="#" aria-label="Story 3"><img src="https://picsum.photos/seed/aurelia-c3/480/480" width="480" height="480" alt="" loading="lazy"></a>
-<a href="#" aria-label="Story 4"><img src="https://picsum.photos/seed/aurelia-c4/480/480" width="480" height="480" alt="" loading="lazy"></a>
-<a href="#" aria-label="Story 5"><img src="https://picsum.photos/seed/aurelia-c5/480/480" width="480" height="480" alt="" loading="lazy"></a>
-<a href="#" aria-label="Story 6"><img src="https://picsum.photos/seed/aurelia-c6/480/480" width="480" height="480" alt="" loading="lazy"></a>
-<a href="#" aria-label="Story 7"><img src="https://picsum.photos/seed/aurelia-c7/480/480" width="480" height="480" alt="" loading="lazy"></a>
-<a href="#" aria-label="Story 8"><img src="https://picsum.photos/seed/aurelia-c8/480/480" width="480" height="480" alt="" loading="lazy"></a>
-<a href="#" aria-label="Story 9"><img src="https://picsum.photos/seed/aurelia-c9/480/480" width="480" height="480" alt="" loading="lazy"></a>
-<a href="#" aria-label="Story 10"><img src="https://picsum.photos/seed/aurelia-c10/480/480" width="480" height="480" alt="" loading="lazy"></a>
+<h2 class="h2" style="margin:0 0 28px;font-size:36px;line-height:1.2">Explore our services</h2>
+<div class="cards">
+<a href="#" class="card"><div><span>Eye conditions</span>Cataracts</div></a>
+<a href="#" class="card"><div><span>Treatments</span>Intraocular Lens Implants</div></a>
+<a href="#" class="card"><div><span>Treatments</span>Glaucoma Treatment</div></a>
+<a href="#" class="card"><div><span>Vision correction</span>SMILE Pro 2.0 &amp; FemtoLASIK</div></a>
+<a href="#" class="card"><div><span>Screening</span>Adult &amp; Children Eye Screening</div></a>
 </div>
 </section>
 </main>
 
 <!-- FOOTER -->
 <footer>
-<div class="foot-mast" style="text-align:center;font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:64px;line-height:1;letter-spacing:-0.04em">Aurelia</div>
-<nav aria-label="Footer" style="display:flex;flex-wrap:wrap;justify-content:center;gap:10px 36px;margin-top:36px;font-family:Jost,sans-serif;font-size:17px;text-transform:uppercase"><a href="#">Contact us</a><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Advertise</a><a href="#">Careers</a></nav>
-<div style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px 28px;margin-top:28px;font-size:15px;font-weight:400;color:#d6d6d6"><a href="#">Instagram</a><a href="#">Facebook</a><a href="#">X</a><a href="#">YouTube</a><a href="#">LinkedIn</a></div>
-<div style="display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-top:28px">
-<a href="#" style="padding:12px 22px;border:1px solid #8a8a8a;border-radius:6px;font-size:14px;font-weight:400">Download on the App Store</a>
-<a href="#" style="padding:12px 22px;border:1px solid #8a8a8a;border-radius:6px;font-size:14px;font-weight:400">Get it on Google Play</a>
+<div style="text-align:center"><img src="https://ascendeyeclinic.com.sg/wp-content/uploads/2026/09/ASCEND-EYE-CLINIC-White-1024x362.png" alt="Ascend Eye Clinic" style="display:inline-block;width:260px;height:auto"></div>
+<div class="foot-cols">
+<div><h3>Cataract</h3><a href="#">Cataract Treatment</a><a href="#">Intraocular Lens Implants</a><a href="#">YAG Laser Capsulotomy</a><a href="#">IOL Exchange</a></div>
+<div><h3>Vision Correction</h3><a href="#">FemtoLASIK</a><a href="#">SMILE Pro 2.0</a><a href="#">SafeSight Transepithelial PRK</a><a href="#">EVO ICL</a><a href="#">Refractive Lens Exchange</a></div>
+<div><h3>Contact Us</h3>1 Farrer Park Station Road<br>#08-15 Farrer Park Medical Centre<br>Singapore 217562<br><a href="tel:+6563203788">+65 6320 3788</a><a href="https://wa.me/6588183788">WhatsApp +65 8818 3788</a><a href="mailto:contact@ascendeyeclinic.sg">contact@ascendeyeclinic.sg</a></div>
+<div><h3>Opening Hours</h3>Mon to Fri: 8.30AM – 5.30PM<br>Sat: 8.30AM – 1.00PM<br>Sun &amp; Public Holidays: Closed</div>
 </div>
-<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;margin-top:44px;padding-top:24px;border-top:1px solid #3a3a3a;font-size:14px;font-weight:400;color:#d6d6d6"><span>© 2026 Aurelia Media. All rights reserved.</span><a href="#top" style="display:flex;align-items:center;gap:8px;color:#fff;font-family:Jost,sans-serif;font-size:15px;text-transform:uppercase"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 15l7-7 7 7"/></svg>Back to top</a></div>
+<div style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px 28px;margin-top:40px;font-size:15px;font-weight:400;color:#d6d6d6"><a href="#">Facebook</a><a href="#">Instagram</a><a href="#">YouTube</a><a href="#">LinkedIn</a></div>
+<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;margin-top:36px;padding-top:24px;border-top:1px solid #3a3a3a;font-size:14px;font-weight:400;color:#d6d6d6"><span>Copyright © 2026 Ascend Eye Clinic. All Rights Reserved.</span><a href="#top" style="display:flex;align-items:center;gap:8px;color:#fff;font-family:Jost,sans-serif;font-size:15px;text-transform:uppercase"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 15l7-7 7 7"/></svg>Back to top</a></div>
 </footer>
 
 </body>

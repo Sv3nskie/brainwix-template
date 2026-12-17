@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aurelia — Magazine article template</title>
+<meta name="description" content="Static magazine article page template. Placeholder text and images.">
+
+<style>
+@font-face{font-family:'Cormorant Garamond';src:url('fonts/CormorantGaramond.ttf') format('truetype');font-weight:300 700;font-display:swap}
+@font-face{font-family:'Jost';src:url('fonts/Jost.ttf') format('truetype');font-weight:100 900;font-display:swap}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:#484848;font-family:Jost,system-ui,sans-serif;font-weight:300}
+a{color:inherit;text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit;cursor:pointer}
+img{display:block;max-width:100%}
+.img{width:100%;height:auto;background:#e8dfd3;object-fit:cover}
+
+/* header */
+.masthead{display:inline-block;font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:84px;line-height:1;letter-spacing:-0.04em;color:#000}
+.navrow{display:flex;align-items:center;justify-content:center;gap:24px;padding:0 9%;height:76px}
+.nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 36px;font-family:Jost,sans-serif;font-size:17px;text-transform:uppercase;color:#000}
+.icon{background:none;border:0;padding:8px;color:#000;display:flex}
+
+/* type */
+.h1{margin:22px 0 0;font-family:'Cormorant Garamond',Georgia,serif;font-weight:400;font-size:40px;line-height:54px;letter-spacing:-0.01em;color:#000}
+.h2{margin:44px 0 22px;font-family:'Cormorant Garamond',Georgia,serif;font-weight:400;font-size:32px;line-height:42px;color:#000}
+.kicker{font-family:Jost,sans-serif;font-size:15px;letter-spacing:0.04em;text-transform:uppercase;color:#6b6b6b}
+.cap{margin-top:12px;font-size:14px;line-height:20px;color:#6b6b6b}
+.cap strong{font-weight:700;color:#484848}
+.ul{color:#000;border-bottom:2px solid #B6A25D}
+.ul:hover{text-decoration:none;border-color:#000}
+
+/* layout */
+.wrap{max-width:1230px;margin:0 auto;padding:0 24px}
+.article{max-width:826px;margin:48px auto 0;padding:0 24px;font-size:18px;line-height:34px}
+.article p{margin:0 0 28px}
+.nl{float:right;width:300px;margin:0 0 28px 32px;border:1px solid #cfcfcf;padding:40px 24px 28px;text-align:center;background:#fff}
+.btn{width:100%;height:48px;border:0;font-family:Jost,sans-serif;font-size:17px;text-transform:uppercase}
+.btn-dark{background:#000;color:#fff}
+.btn-outline{background:#fff;color:#000;border:2px solid #000}
+.rush{display:flex;width:430px;max-width:100%;border:1px solid #cfcfcf;box-shadow:0 3px 8px rgba(0,0,0,.18);background:#fff}
+.dropcap{float:left;font-weight:700;font-size:136px;line-height:.76;padding:8px 14px 0 0;color:#000}
+.tag{padding:10px 18px;border:1px solid #bdbdbd;font-family:Jost,sans-serif;font-size:15px;text-transform:uppercase;line-height:1;color:#000}
+.tag:hover{text-decoration:none;border-color:#000}
+.grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.grid a{display:block;aspect-ratio:1/1;overflow:hidden;background:#e8dfd3}
+.grid img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.grid a:hover img{transform:scale(1.04)}
+footer{margin-top:80px;background:#000;color:#fff;padding:56px 9% 40px}
+footer a:hover{text-decoration:underline}
+
+@media (max-width:820px){
+  .nl{float:none;width:auto;margin:0 0 28px}
+  .navrow{padding:0 16px;height:auto;min-height:60px;padding-top:10px;padding-bottom:10px}
+  .nav{gap:6px 18px;font-size:14px}
+  .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (max-width:560px){
+  .masthead{font-size:52px}
+  .h1{font-size:30px;line-height:40px}
+  .article{font-size:17px;line-height:30px}
+  .dropcap{font-size:96px}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  footer{padding:44px 24px 32px}
+  .foot-mast{font-size:44px!important}
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header style="border-bottom:1px solid #d9d9d9">
+<div style="text-align:center;padding:22px 24px 0">
+<a href="#" class="masthead">Aurelia</a>
+</div>
+<div class="navrow">
+<nav aria-label="Sections" class="nav">
+<a href="#">Section one</a><a href="#">Section two</a><a href="#">Section three</a><a href="#">Section four</a><a href="#">Section five</a><a href="#">Section six</a><a href="#">More</a>
+</nav>
+</div>
+</header>
+
+<main>
+<!-- TITLE BLOCK -->
+<section style="max-width:960px;margin:0 auto;padding:56px 24px 0;text-align:center">
+<div class="kicker"><a href="#">Category</a> <span style="margin:0 6px">|</span> <a href="#">Subcategory</a></div>
+<h1 class="h1">Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod tempor</h1>
+<div style="display:flex;align-items:center;justify-content:center;gap:22px;margin-top:30px;text-align:left">
+<div style="font-size:15px;line-height:22px;font-weight:400">
+<div style="color:#6b6b6b"><a href="#">By Author Name</a></div>
+<div style="color:#000">January 1, 2026</div>
+</div>
+</div>
+</section>
+
+<!-- HERO -->
+<section class="wrap" style="margin-top:38px">
+<img class="img" src="https://picsum.photos/seed/aurelia-hero/1182/700" width="1182" height="700" alt="Placeholder cover image" style="aspect-ratio:1182/700">
+<p class="cap" style="margin-top:14px"><strong style="text-transform:uppercase">Cover</strong> Lorem ipsum dolor sit amet, consectetur adipiscing elit (Photo: Placeholder)</p>
+</section>
+
+<!-- ARTICLE BODY -->
+<article class="article">
+<aside class="nl">
+<div style="font-family:'Cormorant Garamond',Georgia,serif;font-size:34px;line-height:1.2;color:#000;font-weight:500">Our Newsletter</div>
+<p style="margin:14px 0 22px">Lorem ipsum dolor sit amet, consectetur adipiscing elit</p>
+<form onsubmit="return false">
+<label for="em" style="position:absolute;left:-9999px">Email</label>
+<input id="em" type="email" placeholder="Email" autocomplete="email" style="width:100%;height:48px;padding:0 14px;border:1px solid #bdbdbd;font:300 18px Jost,sans-serif;color:#484848;background:#fff">
+<button type="submit" class="btn btn-dark" style="margin-top:22px">Sign up now</button>
+<div style="display:flex;align-items:center;gap:12px;margin:20px 0;font-size:14px;color:#6b6b6b"><span style="flex:1;height:1px;background:#d0d0d0"></span>or<span style="flex:1;height:1px;background:#d0d0d0"></span></div>
+<button type="button" class="btn btn-outline">Continue with email link</button>
+</form>
+<p style="margin:20px 0 0;font-size:14px;line-height:22px;color:#6b6b6b">By signing up, you agree to our <a href="#" style="border-bottom:1px solid #6b6b6b">terms</a> and <a href="#" style="border-bottom:1px solid #6b6b6b">privacy policy</a></p>
+</aside>
+
+<p style="margin:0;font-weight:700">Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat</p>
+<div style="overflow:hidden;height:14px;background:#B6A25D;margin:24px 0 30px"></div>
+
+<p><span class="dropcap">L</span>orem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+<p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</p>
+<p style="font-weight:700;font-style:italic">See also: <a href="#" class="ul">Nemo enim ipsam voluptatem quia voluptas sit aspernatur</a></p>
+
+<figure style="margin:0 0 28px;clear:both">
+<img class="img" src="https://picsum.photos/seed/aurelia-one/777/500" width="777" height="500" alt="Placeholder image" style="aspect-ratio:777/500">
+<figcaption class="cap"><strong>Above</strong> Neque porro quisquam est qui dolorem ipsum quia dolor sit amet (Photo: Placeholder)</figcaption>
+</figure>
+
+<p>Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur.</p>
+<p>Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla pariatur. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupti.</p>
+
+<figure style="margin:0 0 28px">
+<img class="img" src="https://picsum.photos/seed/aurelia-two/777/500" width="777" height="500" alt="Placeholder image" style="aspect-ratio:777/500">
+<figcaption class="cap"><strong>Above</strong> Quos dolores et quas molestias excepturi sint occaecati (Photo: Placeholder)</figcaption>
+</figure>
+
+<p>Temporibus autem quibusdam et aut officiis debitis aut rerum necessitatibus saepe eveniet ut et voluptates repudiandae sint et molestiae non recusandae. Itaque earum rerum hic tenetur a sapiente delectus, ut aut reiciendis voluptatibus maiores alias consequatur aut perferendis doloribus asperiores repellat.</p>
+
+<h2 class="h2">Lorem ipsum dolor sit amet</h2>
+<ol style="margin:0 0 28px;padding-left:28px">
+<li style="margin-bottom:18px;padding-left:6px"><strong style="font-weight:700;color:#000">Lorem ipsum.</strong> Dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt.</li>
+<li style="margin-bottom:18px;padding-left:6px"><strong style="font-weight:700;color:#000">Ut enim ad minim.</strong> Veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip.</li>
+<li style="margin-bottom:18px;padding-left:6px"><strong style="font-weight:700;color:#000">Duis aute irure.</strong> Dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat.</li>
+<li style="margin-bottom:18px;padding-left:6px"><strong style="font-weight:700;color:#000">Excepteur sint.</strong> Occaecat cupidatat non proident, sunt in culpa qui officia deserunt.</li>
+<li style="margin-bottom:18px;padding-left:6px"><strong style="font-weight:700;color:#000">Sed ut perspiciatis.</strong> Unde omnis iste natus error sit voluptatem accusantium doloremque.</li>
+<li style="margin-bottom:18px;padding-left:6px"><strong style="font-weight:700;color:#000">Nemo enim ipsam.</strong> Voluptatem quia voluptas sit aspernatur aut odit aut fugit.</li>
+<li style="margin-bottom:18px;padding-left:6px"><strong style="font-weight:700;color:#000">Neque porro.</strong> Quisquam est qui dolorem ipsum quia dolor sit amet consectetur.</li>
+</ol>
+
+<!-- NOW READ -->
+<section style="margin-top:48px;padding-top:28px;border-top:1px solid #d9d9d9">
+<div style="font-family:Jost,sans-serif;font-weight:500;font-size:20px;letter-spacing:0.02em;text-transform:uppercase;color:#000">Now read</div>
+<ul style="list-style:none;margin:16px 0 0;padding:0">
+<li style="padding:14px 0;border-bottom:1px solid #e4e4e4"><a href="#" class="ul" style="font-weight:400">Lorem ipsum dolor sit amet consectetur</a></li>
+<li style="padding:14px 0;border-bottom:1px solid #e4e4e4"><a href="#" class="ul" style="font-weight:400">Sed do eiusmod tempor incididunt ut labore</a></li>
+<li style="padding:14px 0"><a href="#" class="ul" style="font-weight:400">Ut enim ad minim veniam quis nostrud</a></li>
+</ul>
+</section>
+
+<!-- TAGS -->
+<div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:36px">
+<a href="#" class="tag">Tag one</a>
+<a href="#" class="tag">Tag two</a>
+<a href="#" class="tag">Tag three</a>
+<a href="#" class="tag">Tag four</a>
+<a href="#" class="tag">Tag five</a>
+</div>
+
+<!-- AUTHOR -->
+<section style="display:flex;align-items:center;gap:24px;margin-top:44px;padding:28px 0;border-top:1px solid #d9d9d9;border-bottom:1px solid #d9d9d9">
+<img src="https://picsum.photos/seed/aurelia-author/192/192" width="96" height="96" alt="Author placeholder photo" style="flex:none;width:96px;height:96px;border-radius:50%;object-fit:cover;background:#e8dfd3">
+<div style="font-size:16px;line-height:26px"><div style="font-family:'Cormorant Garamond',Georgia,serif;font-size:26px;line-height:34px;color:#000">Author Name</div><div class="kicker" style="font-size:14px">Job Title</div><div style="margin-top:6px">Lorem ipsum dolor sit amet, consectetur adipiscing elit. <a href="#" class="ul">More stories</a></div></div>
+</section>
+</article>
+
+<!-- CURATED -->
+<section class="wrap" style="margin-top:72px;text-align:center">
+<h2 class="h2" style="margin:0 0 28px;font-size:36px;line-height:1.2">Curated for you</h2>
+<div class="grid">
+<a href="#" aria-label="Story 1"><img src="https://picsum.photos/seed/aurelia-c1/480/480" width="480" height="480" alt="" loading="lazy"></a>
+<a href="#" aria-label="Story 2"><img src="https://picsum.photos/seed/aurelia-c2/480/480" width="480" height="480" alt="" loading="lazy"></a>
+<a href="#" aria-label="Story 3"><img src="https://picsum.photos/seed/aurelia-c3/480/480" width="480" height="480" alt="" loading="lazy"></a>
+<a href="#" aria-label="Story 4"><img src="https://picsum.photos/seed/aurelia-c4/480/480" width="480" height="480" alt="" loading="lazy"></a>
+<a href="#" aria-label="Story 5"><img src="https://picsum.photos/seed/aurelia-c5/480/480" width="480" height="480" alt="" loading="lazy"></a>
+<a href="#" aria-label="Story 6"><img src="https://picsum.photos/seed/aurelia-c6/480/480" width="480" height="480" alt="" loading="lazy"></a>
+<a href="#" aria-label="Story 7"><img src="https://picsum.photos/seed/aurelia-c7/480/480" width="480" height="480" alt="" loading="lazy"></a>
+<a href="#" aria-label="Story 8"><img src="https://picsum.photos/seed/aurelia-c8/480/480" width="480" height="480" alt="" loading="lazy"></a>
+<a href="#" aria-label="Story 9"><img src="https://picsum.photos/seed/aurelia-c9/480/480" width="480" height="480" alt="" loading="lazy"></a>
+<a href="#" aria-label="Story 10"><img src="https://picsum.photos/seed/aurelia-c10/480/480" width="480" height="480" alt="" loading="lazy"></a>
+</div>
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer>
+<div class="foot-mast" style="text-align:center;font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:64px;line-height:1;letter-spacing:-0.04em">Aurelia</div>
+<nav aria-label="Footer" style="display:flex;flex-wrap:wrap;justify-content:center;gap:10px 36px;margin-top:36px;font-family:Jost,sans-serif;font-size:17px;text-transform:uppercase"><a href="#">Contact us</a><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Advertise</a><a href="#">Careers</a></nav>
+<div style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px 28px;margin-top:28px;font-size:15px;font-weight:400;color:#d6d6d6"><a href="#">Instagram</a><a href="#">Facebook</a><a href="#">X</a><a href="#">YouTube</a><a href="#">LinkedIn</a></div>
+<div style="display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-top:28px">
+<a href="#" style="padding:12px 22px;border:1px solid #8a8a8a;border-radius:6px;font-size:14px;font-weight:400">Download on the App Store</a>
+<a href="#" style="padding:12px 22px;border:1px solid #8a8a8a;border-radius:6px;font-size:14px;font-weight:400">Get it on Google Play</a>
+</div>
+<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;margin-top:44px;padding-top:24px;border-top:1px solid #3a3a3a;font-size:14px;font-weight:400;color:#d6d6d6"><span>© 2026 Aurelia Media. All rights reserved.</span><a href="#top" style="display:flex;align-items:center;gap:8px;color:#fff;font-family:Jost,sans-serif;font-size:15px;text-transform:uppercase"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 15l7-7 7 7"/></svg>Back to top</a></div>
+</footer>
+
+</body>
+</html>
