@@ -3,6 +3,10 @@
 Static, single-file magazine article page. No build step, no dependencies.
 All copy is lorem ipsum and all images are placeholders from picsum.photos.
 
+## Themes
+- **V1** `/` — Cormorant Garamond + Jost, navy #0A2E4E / gold #B6A25D. Article: Am I Eligible For Cataract Surgery?
+- **V2** `/v2/` — Montserrat + Cormorant Garamond, teal #0E4F5A / copper #C97B4A. Article: Choosing The Right Cataract Lens Implant.
+
 ## Files
 - `index.html` — the page
 - `404.html` — not-found page
