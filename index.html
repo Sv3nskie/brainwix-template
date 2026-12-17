@@ -98,6 +98,11 @@ footer a:hover{text-decoration:underline}
 .book-hours div{display:grid;grid-template-columns:auto auto;gap:6px 18px;font-size:15px;line-height:22px;color:#fff}
 .book-hours b{font-weight:500}
 .book-hours span{color:rgba(255,255,255,.85)}
+.bio-more{margin-top:28px}
+.bio-toggle{display:inline-flex;align-items:center;gap:8px;margin-top:18px;padding:0 0 3px;background:none;border:0;border-bottom:1px solid var(--secondary);color:var(--primary);font-family:Jost,sans-serif;font-weight:500;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+.bio-toggle:hover{border-color:var(--primary)}
+.bio-toggle svg{transition:transform .25s}
+.bio-toggle[aria-expanded="true"] svg{transform:rotate(180deg)}
 .cards{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
 .card{position:relative;display:flex;align-items:flex-end;aspect-ratio:1/1;padding:22px;overflow:hidden;background:#111;text-align:left;font-family:'Cormorant Garamond',Georgia,serif;font-size:24px;line-height:1.15;color:#fff}
 .card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s}
@@ -245,8 +250,11 @@ footer a:hover{text-decoration:underline}
 </div>
 <div style="font-size:17px;line-height:30px;margin-top:24px">
 <p>Dr Errol Chan, Medical Director and Senior Consultant Ophthalmologist at Ascend Eye Clinic in Singapore, has more than 18 years of clinical experience and has performed over 10,000 eye procedures. He is a triple-Fellowship trained and internationally-recognised Ophthalmologist. He was awarded international fellowships at McGill University, Canada and Moorfields Eye Hospital London, UK, and holds Ophthalmology accreditation from the UK, Canada and Singapore.</p>
+<div class="bio-more" id="bio-more" hidden>
 <p>Dr Chan specialises in treating all cataract conditions, including high-risk and complex cases, including cataracts in patients who desire a high degree of spectacle-independence or a customised solution to improving their vision. He also consults with patients requiring concurrent management of cataract and their glaucoma or retinal condition, and for patients seeking a second opinion on their diagnosis or treatment options.</p>
 <p style="margin:0">Dr Chan’s approach is highly personalised to every patient he serves. He carefully considers each patient’s prescription, eye health, lifestyle and visual needs before recommending the most medically-appropriate treatment option that is most suited to them. Guided by compassion, he aims to ensure that his patients feel heard, reassured and supported throughout their treatment journey. By leveraging on diagnostic technology and providing personalised, attentive care, he helps patients to achieve their optimal visual potential. <a href="https://ascendeyeclinic.com.sg/dr-errol-chan/" class="ul">More about Dr Chan</a></p>
+</div>
+<button type="button" class="bio-toggle" aria-expanded="false" aria-controls="bio-more">Read more<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
 </div>
 </section>
 </article>
@@ -277,5 +285,8 @@ footer a:hover{text-decoration:underline}
 <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;margin-top:36px;padding-top:24px;border-top:1px solid rgba(255,255,255,.2);font-size:14px;font-weight:400;color:#d6d6d6"><span>Copyright © 2026 Ascend Eye Clinic. All Rights Reserved.</span><a href="#top" style="display:flex;align-items:center;gap:8px;color:#fff;font-family:Jost,sans-serif;font-size:15px;text-transform:uppercase"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 15l7-7 7 7"/></svg>Back to top</a></div>
 </footer>
 
+<script>
+document.querySelectorAll('.bio-toggle').forEach(function(b){b.addEventListener('click',function(){var t=document.getElementById(b.getAttribute('aria-controls')),o=b.getAttribute('aria-expanded')==='true';t.hidden=o;b.setAttribute('aria-expanded',!o);b.firstChild.textContent=o?'Read more':'Read less';});});
+</script>
 </body>
 </html>
