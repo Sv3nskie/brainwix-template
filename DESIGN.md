@@ -3,7 +3,7 @@
 Reference: editorial luxury-magazine article page (Tatler Asia style). Placeholder brand "Aurelia"; replace masthead, copy, images, author. `index.html` is a static, responsive implementation (inline styles, no build step). Port it to your framework/components as needed.
 
 ## Fonts (self-hosted, `fonts/`)
-Same typefaces as the Tatler Asia reference. Both are commercial and must be licensed; the CSS already points at the files below (see `fonts/README-Tatler-fonts.txt`). Until they are added, pages render the bundled free stand-ins Playfair Display (for Austin) and Inter (for GT America), then Cormorant Garamond / Jost.
+Same typefaces as the Tatler Asia reference. Both are commercial and must be licensed; the CSS already points at the files below (see `fonts/README-Tatler-fonts.txt`). Until they are added, pages render the bundled free stand-ins Instrument Serif (for Austin) and Archivo (for GT America, condensed width for nav/buttons), then Cormorant Garamond / Jost.
 - Display/headlines: Austin (Commercial Type) 400, Semibold 500-700 for masthead (masthead 84px / -0.04em; H1 40/54px, -0.01em; H2 32/42px; newsletter title 34px); Austin Italic for pull quotes
 - Nav, buttons, tags, labels: GT America (Grilli Type) 400/500, uppercase, 15-17px; buttons use GT America Compressed Medium
 - Body: GT America Regular 400, 18/34px; bold standfirst 700; drop cap 700, 136px
