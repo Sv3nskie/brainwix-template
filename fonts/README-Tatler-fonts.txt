@@ -3,7 +3,9 @@ Tatler Asia reference fonts (licensed, not included)
 
 index.html, template.html and 404.html declare @font-face rules for these
 files. Buy the licences and place the woff2 files at exactly these paths.
-Until then the pages fall back to Cormorant Garamond / Jost.
+Until then the pages render the bundled free stand-ins (OFL):
+  PlayfairDisplay.ttf / PlayfairDisplay-Italic.ttf  (for Austin)
+  Inter.ttf                                        (for GT America)
 
 Austin — Commercial Type (https://commercialtype.com/catalog/austin)
   fonts/Austin/Austin-Light.woff2          weight 300

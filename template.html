@@ -16,12 +16,16 @@
 @font-face{font-family:'GT America';src:url('fonts/GTAmerica/GTAmerica-Regular.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
 @font-face{font-family:'GT America';src:url('fonts/GTAmerica/GTAmerica-Standard-Bold.woff2') format('woff2');font-weight:500 700;font-style:normal;font-display:swap}
 @font-face{font-family:'GT America';src:url('fonts/GTAmerica/GTAmerica-CompressedMedium.woff2') format('woff2');font-weight:500;font-stretch:condensed;font-style:normal;font-display:swap}
-/* Fallbacks until the licensed files above are added */
+/* Free stand-ins until the licensed files above are added */
+@font-face{font-family:'Playfair Display';src:url('fonts/PlayfairDisplay.ttf') format('truetype');font-weight:400 900;font-style:normal;font-display:swap}
+@font-face{font-family:'Playfair Display';src:url('fonts/PlayfairDisplay-Italic.ttf') format('truetype');font-weight:400 900;font-style:italic;font-display:swap}
+@font-face{font-family:'Inter';src:url('fonts/Inter.ttf') format('truetype');font-weight:100 900;font-display:swap}
+
 @font-face{font-family:'Cormorant Garamond';src:url('fonts/CormorantGaramond.ttf') format('truetype');font-weight:300 700;font-display:swap}
 @font-face{font-family:'GT America','Jost';src:url('fonts/Jost.ttf') format('truetype');font-weight:100 900;font-display:swap}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:#fff;color:#484848;font-family:'GT America',Jost,system-ui,sans-serif;font-weight:400}
+body{margin:0;background:#fff;color:#484848;font-family:'GT America',Inter,Jost,system-ui,sans-serif;font-weight:400}
 a{color:inherit;text-decoration:none}
 a:hover{text-decoration:underline}
 button{font:inherit;cursor:pointer}
@@ -29,15 +33,15 @@ img{display:block;max-width:100%}
 .img{width:100%;height:auto;background:#e8dfd3;object-fit:cover}
 
 /* header */
-.masthead{display:inline-block;font-family:Austin,'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:84px;line-height:1;letter-spacing:-0.04em;color:var(--primary)}
+.masthead{display:inline-block;font-family:Austin,'Playfair Display','Cormorant Garamond',Georgia,serif;font-weight:500;font-size:84px;line-height:1;letter-spacing:-0.04em;color:var(--primary)}
 .navrow{display:flex;align-items:center;justify-content:center;gap:24px;padding:0 9%;height:76px}
-.nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 36px;font-family:'GT America',Jost,sans-serif;font-size:17px;text-transform:uppercase;color:var(--primary)}
+.nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 36px;font-family:'GT America',Inter,Jost,sans-serif;font-size:17px;text-transform:uppercase;color:var(--primary)}
 .icon{background:none;border:0;padding:8px;color:#000;display:flex}
 
 /* type */
-.h1{margin:22px 0 0;font-family:Austin,'Cormorant Garamond',Georgia,serif;font-weight:400;font-size:40px;line-height:54px;letter-spacing:-0.01em;color:var(--primary)}
-.h2{margin:44px 0 22px;font-family:Austin,'Cormorant Garamond',Georgia,serif;font-weight:400;font-size:32px;line-height:42px;color:var(--primary)}
-.kicker{font-family:'GT America',Jost,sans-serif;font-size:15px;letter-spacing:0.04em;text-transform:uppercase;color:#6b6b6b}
+.h1{margin:22px 0 0;font-family:Austin,'Playfair Display','Cormorant Garamond',Georgia,serif;font-weight:400;font-size:40px;line-height:54px;letter-spacing:-0.01em;color:var(--primary)}
+.h2{margin:44px 0 22px;font-family:Austin,'Playfair Display','Cormorant Garamond',Georgia,serif;font-weight:400;font-size:32px;line-height:42px;color:var(--primary)}
+.kicker{font-family:'GT America',Inter,Jost,sans-serif;font-size:15px;letter-spacing:0.04em;text-transform:uppercase;color:#6b6b6b}
 .cap{margin-top:12px;font-size:14px;line-height:20px;color:#6b6b6b}
 .cap strong{font-weight:700;color:#484848}
 .ul{color:var(--primary);border-bottom:2px solid var(--secondary)}
@@ -48,12 +52,12 @@ img{display:block;max-width:100%}
 .article{max-width:826px;margin:48px auto 0;padding:0 24px;font-size:18px;line-height:34px}
 .article p{margin:0 0 28px}
 .nl{float:right;width:300px;margin:0 0 28px 32px;border:1px solid #cfcfcf;padding:40px 24px 28px;text-align:center;background:#fff}
-.btn{width:100%;height:48px;border:0;font-family:'GT America',Jost,sans-serif;font-size:17px;text-transform:uppercase}
+.btn{width:100%;height:48px;border:0;font-family:'GT America',Inter,Jost,sans-serif;font-size:17px;text-transform:uppercase}
 .btn-dark{background:var(--primary);color:#fff}
 .btn-outline{background:#fff;color:var(--primary);border:2px solid var(--primary)}
 .rush{display:flex;width:430px;max-width:100%;border:1px solid #cfcfcf;box-shadow:0 3px 8px rgba(0,0,0,.18);background:#fff}
 .dropcap{float:left;font-weight:700;font-size:136px;line-height:.76;padding:8px 14px 0 0;color:var(--secondary)}
-.tag{padding:10px 18px;border:1px solid #bdbdbd;font-family:'GT America',Jost,sans-serif;font-size:15px;text-transform:uppercase;line-height:1;color:#000}
+.tag{padding:10px 18px;border:1px solid #bdbdbd;font-family:'GT America',Inter,Jost,sans-serif;font-size:15px;text-transform:uppercase;line-height:1;color:#000}
 .tag:hover{text-decoration:none;border-color:var(--primary);color:var(--primary)}
 .grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
 .grid a{display:block;aspect-ratio:1/1;overflow:hidden;background:#e8dfd3}
@@ -115,7 +119,7 @@ footer a:hover{text-decoration:underline}
 <!-- ARTICLE BODY -->
 <article class="article">
 <aside class="nl">
-<div style="font-family:Austin,'Cormorant Garamond',Georgia,serif;font-size:34px;line-height:1.2;color:var(--primary);font-weight:500">Our Newsletter</div>
+<div style="font-family:Austin,'Playfair Display','Cormorant Garamond',Georgia,serif;font-size:34px;line-height:1.2;color:var(--primary);font-weight:500">Our Newsletter</div>
 <p style="margin:14px 0 22px">Lorem ipsum dolor sit amet, consectetur adipiscing elit</p>
 <form onsubmit="return false">
 <label for="em" style="position:absolute;left:-9999px">Email</label>
@@ -162,7 +166,7 @@ footer a:hover{text-decoration:underline}
 
 <!-- NOW READ -->
 <section style="margin-top:48px;padding-top:28px;border-top:1px solid #d9d9d9">
-<div style="font-family:'GT America',Jost,sans-serif;font-weight:500;font-size:20px;letter-spacing:0.02em;text-transform:uppercase;color:#000">Now read</div>
+<div style="font-family:'GT America',Inter,Jost,sans-serif;font-weight:500;font-size:20px;letter-spacing:0.02em;text-transform:uppercase;color:#000">Now read</div>
 <ul style="list-style:none;margin:16px 0 0;padding:0">
 <li style="padding:14px 0;border-bottom:1px solid #e4e4e4"><a href="#" class="ul" style="font-weight:400">Lorem ipsum dolor sit amet consectetur</a></li>
 <li style="padding:14px 0;border-bottom:1px solid #e4e4e4"><a href="#" class="ul" style="font-weight:400">Sed do eiusmod tempor incididunt ut labore</a></li>
@@ -182,7 +186,7 @@ footer a:hover{text-decoration:underline}
 <!-- AUTHOR -->
 <section style="display:flex;align-items:center;gap:24px;margin-top:44px;padding:28px 0;border-top:1px solid #d9d9d9;border-bottom:1px solid #d9d9d9">
 <img src="https://picsum.photos/seed/aurelia-author/192/192" width="96" height="96" alt="Author placeholder photo" style="flex:none;width:96px;height:96px;border-radius:50%;object-fit:cover;background:#e8dfd3">
-<div style="font-size:16px;line-height:26px"><div style="font-family:Austin,'Cormorant Garamond',Georgia,serif;font-size:26px;line-height:34px;color:var(--primary)">Author Name</div><div class="kicker" style="font-size:14px">Job Title</div><div style="margin-top:6px">Lorem ipsum dolor sit amet, consectetur adipiscing elit. <a href="#" class="ul">More stories</a></div></div>
+<div style="font-size:16px;line-height:26px"><div style="font-family:Austin,'Playfair Display','Cormorant Garamond',Georgia,serif;font-size:26px;line-height:34px;color:var(--primary)">Author Name</div><div class="kicker" style="font-size:14px">Job Title</div><div style="margin-top:6px">Lorem ipsum dolor sit amet, consectetur adipiscing elit. <a href="#" class="ul">More stories</a></div></div>
 </section>
 </article>
 
@@ -206,14 +210,14 @@ footer a:hover{text-decoration:underline}
 
 <!-- FOOTER -->
 <footer>
-<div class="foot-mast" style="text-align:center;font-family:Austin,'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:64px;line-height:1;letter-spacing:-0.04em">Aurelia</div>
-<nav aria-label="Footer" style="display:flex;flex-wrap:wrap;justify-content:center;gap:10px 36px;margin-top:36px;font-family:'GT America',Jost,sans-serif;font-size:17px;text-transform:uppercase"><a href="#">Contact us</a><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Advertise</a><a href="#">Careers</a></nav>
+<div class="foot-mast" style="text-align:center;font-family:Austin,'Playfair Display','Cormorant Garamond',Georgia,serif;font-weight:500;font-size:64px;line-height:1;letter-spacing:-0.04em">Aurelia</div>
+<nav aria-label="Footer" style="display:flex;flex-wrap:wrap;justify-content:center;gap:10px 36px;margin-top:36px;font-family:'GT America',Inter,Jost,sans-serif;font-size:17px;text-transform:uppercase"><a href="#">Contact us</a><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Advertise</a><a href="#">Careers</a></nav>
 <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px 28px;margin-top:28px;font-size:15px;font-weight:400;color:#d6d6d6"><a href="#">Instagram</a><a href="#">Facebook</a><a href="#">X</a><a href="#">YouTube</a><a href="#">LinkedIn</a></div>
 <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-top:28px">
 <a href="#" style="padding:12px 22px;border:1px solid #8a8a8a;border-radius:6px;font-size:14px;font-weight:400">Download on the App Store</a>
 <a href="#" style="padding:12px 22px;border:1px solid #8a8a8a;border-radius:6px;font-size:14px;font-weight:400">Get it on Google Play</a>
 </div>
-<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;margin-top:44px;padding-top:24px;border-top:1px solid rgba(255,255,255,.2);font-size:14px;font-weight:400;color:#d6d6d6"><span>© 2026 Aurelia Media. All rights reserved.</span><a href="#top" style="display:flex;align-items:center;gap:8px;color:#fff;font-family:'GT America',Jost,sans-serif;font-size:15px;text-transform:uppercase"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 15l7-7 7 7"/></svg>Back to top</a></div>
+<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;margin-top:44px;padding-top:24px;border-top:1px solid rgba(255,255,255,.2);font-size:14px;font-weight:400;color:#d6d6d6"><span>© 2026 Aurelia Media. All rights reserved.</span><a href="#top" style="display:flex;align-items:center;gap:8px;color:#fff;font-family:'GT America',Inter,Jost,sans-serif;font-size:15px;text-transform:uppercase"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 15l7-7 7 7"/></svg>Back to top</a></div>
 </footer>
 
 </body>
