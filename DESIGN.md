@@ -2,10 +2,11 @@
 
 Reference: editorial luxury-magazine article page (Tatler Asia style). Placeholder brand "Aurelia"; replace masthead, copy, images, author. `index.html` is a static, responsive implementation (inline styles, no build step). Port it to your framework/components as needed.
 
-## Fonts (self-hosted, `fonts/`, from the Ascend approved set)
-- Display/headlines: Cormorant Garamond 400/500 variable (masthead 84px / -0.04em; H1 40/54px, -0.01em; H2 32/42px; newsletter title 34px)
-- Nav, buttons, tags, labels: Jost 400/500, uppercase, 15-17px
-- Body: Jost 300, 18/34px; bold standfirst 700; drop cap 700, 136px
+## Fonts (self-hosted, `fonts/`)
+Same typefaces as the Tatler Asia reference. Both are commercial and must be licensed; the CSS already points at the files below (see `fonts/README-Tatler-fonts.txt`). Until they are added, pages fall back to Cormorant Garamond / Jost.
+- Display/headlines: Austin (Commercial Type) 400, Semibold 500-700 for masthead (masthead 84px / -0.04em; H1 40/54px, -0.01em; H2 32/42px; newsletter title 34px); Austin Italic for pull quotes
+- Nav, buttons, tags, labels: GT America (Grilli Type) 400/500, uppercase, 15-17px; buttons use GT America Compressed Medium
+- Body: GT America Regular 400, 18/34px; bold standfirst 700; drop cap 700, 136px
 
 ## Colors
 - Primary navy #0A2E4E (masthead, headings, nav, drop cap, standfirst bar, pull-quote rule, link text, primary/outline buttons, footer bg); body text #484848, meta/captions #6b6b6b (4.5:1 on white)
